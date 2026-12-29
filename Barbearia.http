@@ -1,0 +1,22 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+POST http://localhost:5093/api/Clientes
+Content-Type: application/json
+
+{
+    "nome": "Valmir Cardoso",
+    "telefone": "11999232323",
+    "email": "valmircardoso@eaeaeae"
+}
+
+###
+DELETE http://localhost:5093/api/Clientes/3
+
+###
+PUT http://localhost:5093/api/Clientes/3
+Content-Type: application/json
+
+{
+    "nome": "Sabrina Silva",
+    "telefone": "117676767676",
+    "email": "sixseven@gmail.com"
+}
