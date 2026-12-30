@@ -9,6 +9,7 @@ builder.Services.AddDbContext<BarbeariaContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
+builder.Services.AddScoped<IBarbeiroRepository, BarbeiroRepository>();
 
 // Add services to the container.
 
