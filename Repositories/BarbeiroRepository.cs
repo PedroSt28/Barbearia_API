@@ -32,7 +32,7 @@ namespace Projeto_Barbearia.Repositories
            return _context.Barbeiros.Find(Id);
         }
 
-        public void Excluir(int Id)
+        public void Deletar(int Id)
         {
       
 
